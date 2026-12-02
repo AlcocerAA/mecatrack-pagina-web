@@ -12,6 +12,9 @@ Proyecto académico de TECSUP Arequipa. Landing page responsiva con HTML5, CSS3,
 
 Alternativa: abre `index.html` directamente o utiliza Live Server de VS Code. No necesitas instalar ninguna librería. Para cambiar el puerto en PowerShell: `$env:PORT=8080; npm start`.
 
+## Publicar en Vercel
+El sitio es estático y `vercel.json` configura la raíz del proyecto como salida, sin ejecutar el servidor local `server.js`. En Vercel, conecta este repositorio y confirma que **Root Directory** sea la raíz del repositorio. Después de cada push a `main`, Vercel debería generar un nuevo despliegue.
+
 ## Funciones
 - Landing responsive, navegación, animaciones de desplazamiento y microinteracciones.
 - Visor 3D WebGL: arrastre, zoom, giro automático, cubierta separada, selección de componentes y reinicio. Las flechas y +/- permiten manejarlo con teclado. En escritorio, usa la rueda cuando el visor tiene el foco. Si WebGL no está disponible, se activa automáticamente un visor alternativo con transformaciones CSS 3D.
